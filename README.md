@@ -134,7 +134,7 @@ Checkpoint data is deleted when a thread completes to avoid stale state reuse.
 
 ### 1. Clone the Repository
 ```
-git clone "https://github.com/abhi-Sharma-Raun/NCO-Classification-Chatbot.git"
+git clone "https://github.com/sarathchandra-naidu /NCO-Classification-Chatbot.git"
 cd nco-classification-chatbot
 ```
 ### 2. Create Virtual Environment
